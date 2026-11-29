@@ -104,7 +104,7 @@ export const siteData: SiteData = {
       title: "Quickart — Responsive E-commerce Mobile Application",
       role: "Mobile App Developer",
       description:
-        "E-commerce app using AI and AR so buyers can make better purchase decisions, with a virtual fit-on room built on 3D models. I built the Flutter client with REST API integration and S3-backed media storage.",
+        "Flutter mobile client for the Quickart e-commerce web platform. I built the whole app: product browsing, search and filtering, user accounts, REST API integration with MongoDB Atlas, and product images served from AWS S3.",
       tech: ["Flutter", "Dart", "MongoDB Atlas", "AWS S3", "REST APIs"],
       githubUrl: "https://github.com/lynx7843/Quickart-mobile",
       posterWide: "/img/quickart-wide.png",
