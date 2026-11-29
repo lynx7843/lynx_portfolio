@@ -71,7 +71,7 @@ export const siteData: SiteData = {
     name: "Dilan Amantha",
     title: "Software Engineer | Full-Stack Developer",
     location: "Kirindiwela, Sri Lanka",
-    bio: "Third-year undergraduate with practical experience developing scalable web, mobile and Windows applications. I build full-stack applications with React, SvelteKit, Flutter and ASP.NET Core, backed by AWS serverless services and relational databases. Experienced in cross-platform products involving IoT devices, real-time data and dashboard interfaces, with a focus on maintainable code and clean, minimal user interfaces. Recently interested in machine learning, networking, server-side operations and developing deep learning algorithms.",
+    bio: "Full-stack developer working with React, Flutter, ASP.NET Core and AWS. Third-year Software Engineering undergraduate, freelancing since 2025. Looking for a software engineering internship.",
   },
   contactInfo: {
     email: "eadaedirisingha@gmail.com",
@@ -81,36 +81,12 @@ export const siteData: SiteData = {
   },
   techStack: [
     {
-      label: "Languages",
-      items: ["C", "C#", "C++", "Dart", "Go", "Java", "JavaScript", "Kotlin", "PHP", "Python", "Swift"],
+      label: "Daily",
+      items: ["React", "TypeScript", "Tailwind CSS", "Flutter", "SvelteKit", "ASP.NET Core", "Node.js", "Fastify", "Zod", "FastAPI", "PostgreSQL", "AWS"],
     },
     {
-      label: "Frontend",
-      items: ["HTML5", "React", "SvelteKit", "Bootstrap", "Tailwind CSS", "Three.js", "Vite"],
-    },
-    {
-      label: "Backend",
-      items: [".NET", "Node.js", "Apache", "Tomcat", "Maven", "JWT", "NPM"],
-    },
-    {
-      label: "Databases",
-      items: ["DynamoDB", "SQL Server", "MongoDB", "MySQL", "PostgreSQL"],
-    },
-    {
-      label: "Cloud & Infrastructure",
-      items: ["AWS", "Cloudflare", "Firebase", "Docker", "Kubernetes"],
-    },
-    {
-      label: "Tools & DevOps",
-      items: ["Git", "GitHub", "Postman", "Arduino"],
-    },
-    {
-      label: "Mobile & Desktop",
-      items: ["Flutter", "Android Studio", "WPF", "Windows Forms"],
-    },
-    {
-      label: "AI & Networking",
-      items: ["TensorFlow", "PyTorch", "scikit-learn", "NumPy", "Pandas", "Linux", "Wireshark", "MQTT"],
+      label: "Familiar",
+      items: ["MongoDB", "DynamoDB", "SQL Server", "Arduino", "Docker", "Git"],
     },
   ],
   projects: [
@@ -128,7 +104,7 @@ export const siteData: SiteData = {
       title: "Quickart — Responsive E-commerce Mobile Application",
       role: "Mobile App Developer",
       description:
-        "E-commerce app using AI and AR so buyers can make better purchase decisions, with a virtual fit-on room built on 3D models. I built the Flutter client with REST API integration and S3-backed media storage.",
+        "Flutter mobile client for the Quickart e-commerce web platform. I built the whole app: product browsing, search and filtering, user accounts, REST API integration with MongoDB Atlas, and product images served from AWS S3.",
       tech: ["Flutter", "Dart", "MongoDB Atlas", "AWS S3", "REST APIs"],
       githubUrl: "https://github.com/lynx7843/Quickart-mobile",
       posterWide: "/img/quickart-wide.png",
