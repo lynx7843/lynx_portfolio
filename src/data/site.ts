@@ -81,36 +81,12 @@ export const siteData: SiteData = {
   },
   techStack: [
     {
-      label: "Languages",
-      items: ["C", "C#", "C++", "Dart", "Go", "Java", "JavaScript", "Kotlin", "PHP", "Python", "Swift"],
+      label: "Daily",
+      items: ["React", "TypeScript", "Tailwind CSS", "Flutter", "SvelteKit", "ASP.NET Core", "Node.js", "Fastify", "Zod", "FastAPI", "PostgreSQL", "AWS"],
     },
     {
-      label: "Frontend",
-      items: ["HTML5", "React", "SvelteKit", "Bootstrap", "Tailwind CSS", "Three.js", "Vite"],
-    },
-    {
-      label: "Backend",
-      items: [".NET", "Node.js", "Apache", "Tomcat", "Maven", "JWT", "NPM"],
-    },
-    {
-      label: "Databases",
-      items: ["DynamoDB", "SQL Server", "MongoDB", "MySQL", "PostgreSQL"],
-    },
-    {
-      label: "Cloud & Infrastructure",
-      items: ["AWS", "Cloudflare", "Firebase", "Docker", "Kubernetes"],
-    },
-    {
-      label: "Tools & DevOps",
-      items: ["Git", "GitHub", "Postman", "Arduino"],
-    },
-    {
-      label: "Mobile & Desktop",
-      items: ["Flutter", "Android Studio", "WPF", "Windows Forms"],
-    },
-    {
-      label: "AI & Networking",
-      items: ["TensorFlow", "PyTorch", "scikit-learn", "NumPy", "Pandas", "Linux", "Wireshark", "MQTT"],
+      label: "Familiar",
+      items: ["MongoDB", "DynamoDB", "SQL Server", "Arduino", "Docker", "Git"],
     },
   ],
   projects: [
